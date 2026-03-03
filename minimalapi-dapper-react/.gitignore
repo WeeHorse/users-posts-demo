@@ -1,0 +1,40 @@
+# =========================
+# Backend (.NET)
+# =========================
+
+backend/**/bin/
+backend/**/obj/
+
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# SQLite
+*.db
+*.db-shm
+*.db-wal
+
+# Logs
+*.log
+
+# =========================
+# Frontend (Node / React)
+# =========================
+
+frontend/node_modules/
+frontend/dist/
+
+# Vite
+frontend/.vite/
+
+# Environment files
+frontend/.env
+frontend/.env.*
+
+# IDE
+.idea/
+.vscode/
+
+# Mac
+.DS_Store

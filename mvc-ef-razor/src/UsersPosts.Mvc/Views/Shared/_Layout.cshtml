@@ -1,0 +1,39 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width" />
+  <title>Users & Posts (MVC)</title>
+  <style>
+    body { font-family: system-ui, sans-serif; max-width: 860px; margin: 2rem auto; padding: 0 1rem; }
+    input, textarea { width: 100%; padding: .5rem; margin: .25rem 0; }
+    textarea { min-height: 120px; }
+    .error { color: #b00020; }
+    .topbar { display:flex; justify-content:space-between; align-items:center; gap:1rem; }
+    a { text-decoration: none; }
+    button { padding: .5rem .75rem; }
+    .card { border: 1px solid #ddd; border-radius: 12px; padding: 1rem; margin: .75rem 0; }
+    .muted { color: #555; font-size: .9rem; }
+  </style>
+</head>
+<body>
+  <div class="topbar">
+    <div><a href="/Posts">Posts</a></div>
+    <div>
+      @if (User?.Identity?.IsAuthenticated ?? false)
+      {
+        <form method="post" action="/Account/Logout" style="display:inline">
+          <button type="submit">Logout</button>
+        </form>
+      }
+      else
+      {
+        <a href="/Account/Login">Login</a> 
+        <a href="/Account/Register">Register</a>
+      }
+    </div>
+  </div>
+  <hr />
+  @RenderBody()
+</body>
+</html>

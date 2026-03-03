@@ -1,0 +1,8 @@
+<h2>Register</h2>
+@if (ViewBag.Error != null) { <p class="error">@ViewBag.Error</p> }
+<form method="post">
+  <input name="Email" placeholder="email" />
+  <input name="Password" type="password" placeholder="password" />
+  <button type="submit">Register</button>
+</form>
+<p class="muted">Already have an account? <a href="/Account/Login">Login</a></p>

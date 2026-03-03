@@ -1,0 +1,26 @@
+@model List<UsersPosts.Mvc.Entities.PostEntity>
+
+<h2>Posts</h2>
+
+@if (User?.Identity?.IsAuthenticated ?? false)
+{
+  <p><a href="/Posts/Create">Create post</a></p>
+}
+else
+{
+  <p class="muted">Login to create posts.</p>
+}
+
+@foreach (var p in Model)
+{
+  <div class="card">
+    <div><b>@p.Title</b></div>
+    <div class="muted">@p.User?.Email • @p.CreatedAt.ToLocalTime()</div>
+    <div style="margin-top:.5rem; white-space:pre-wrap">@p.Body</div>
+  </div>
+}
+
+@if (Model.Count == 0)
+{
+  <p class="muted">No posts yet.</p>
+}

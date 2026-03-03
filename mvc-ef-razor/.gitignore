@@ -1,0 +1,32 @@
+# =========================
+# .NET / ASP.NET Core
+# =========================
+
+bin/
+obj/
+
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Rider / VS Code
+.idea/
+.vscode/
+
+# Mac
+.DS_Store
+
+# Logs
+*.log
+
+# SQLite database files
+*.db
+*.db-shm
+*.db-wal
+
+# ASP.NET Core
+appsettings.Development.json
+
+# Publish
+publish/
